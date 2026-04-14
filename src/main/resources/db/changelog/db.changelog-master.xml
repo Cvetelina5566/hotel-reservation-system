@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://liquibase.org"
+        xmlns:xsi="http://w3.org"
+        xsi:schemaLocation="http://liquibase.org
+        http://liquibase.org/dbchangelog-4.3.xsd">
+
+    <changeSet id="1" author="student">
+        <createTable tableName="rooms">
+            <column name="id" type="BIGINT" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false""")/>>
+            </column>
+            <column name="room_number" type="VARCHAR(50)">
+                <constraints nullable="false" unique="true""")/>>
+            </column>
+            <column name="price_per_night" type="DECIMAL(10,2)">
+                <constraints nullable="false""")/>>
+            </column>
+        </createTable>
+    </changeSet>
+
+</databaseChangeLog>
